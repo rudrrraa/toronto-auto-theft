@@ -13,3 +13,6 @@ desktop.ini
 .idea/
 
 # Fresh data held back for the rerun is kept OUTSIDE this folder, never here
+
+# Scratch notebooks (test drives) are not committed
+scratch*.ipynb
