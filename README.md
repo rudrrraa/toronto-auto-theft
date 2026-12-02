@@ -29,12 +29,12 @@ My Assignment 2 report (in [`earlier-work/`](earlier-work/), unchanged) found th
 |---|---|---|
 | Dataset | Auto Theft Open Data | Neighbourhood Profiles, 2021 Census (158 neighbourhoods) |
 | Source | Toronto Police Service, [link](https://data.tps.ca/datasets/TorontoPS::auto-theft-open-data/about), as given in the course (A2 Report C) | City of Toronto Open Data, [link](https://open.toronto.ca/dataset/neighbourhood-profiles/) |
-| Downloaded | November 24, 2026 (course file) | December 1, 2026 |
+| Downloaded | November 24, 2026 (course file) | December 2, 2026 |
 | One row is | one reported car theft | one census measure (for example total population); each neighbourhood is a column |
-| File in `data/raw/` | `auto_theft_clean.csv.gz` | TO ADD |
+| File in `data/raw/` | `auto_theft_clean.csv.gz` | `nbhd_2021_census_profile_full_158model.xlsx` |
 | Chapters that need it | 1, 2, 3, 4 | 2, 3, 4 (population for thefts per 1,000 residents) |
 
-**Shared key:** the neighbourhood number, `hood_158` in the theft data and the neighbourhood number row in the Neighbourhood Profiles, for Toronto's 158 neighbourhoods. I join on the number, not the name, because names can be written differently.
+**Shared key:** the neighbourhood number, `hood_158` in the theft data and the neighbourhood number row in the Neighbourhood Profiles, for Toronto's 158 neighbourhoods. I join on the number, not the name, because 7 names are written differently in the two files (for example "Yonge-St.Clair" and "Yonge-St. Clair"). A first check found all 158 numbers in both files.
 
 ## Fresh data
 
